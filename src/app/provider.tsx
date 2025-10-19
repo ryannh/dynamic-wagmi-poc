@@ -13,7 +13,7 @@ export default function Providers({ children }: { children: React.ReactNode }) {
   return (
     <DynamicContextProvider
       settings={{
-        environmentId: "d229e873-4319-40de-9dbe-6830f630b0ec",
+        environmentId: process.env.NEXT_PUBLIC_DYNAMIC_ENV_ID ?? "",
         walletConnectors: [EthereumWalletConnectors, SolanaWalletConnectors],
         initialAuthenticationMode: "connect-only",
       }}
