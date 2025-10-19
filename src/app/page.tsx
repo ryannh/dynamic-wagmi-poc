@@ -27,7 +27,9 @@ export default function HomePage() {
       <h1 className="mb-2 text-2xl font-bold">Dynamic + Wagmi POC</h1>
 
       {!primaryWallet ? (
-        <div></div>
+        <div>
+          <button onClick={() => setShowAuthFlow(true)}>Login</button>
+        </div>
       ) : (
         <div className="flex flex-col items-center gap-4">
           <div className="text-gray-400">
